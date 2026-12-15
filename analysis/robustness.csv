@@ -1,0 +1,9 @@
+pert,dice,iou,precision,recall
+none,0.8792,0.7849,0.8635,0.8962
+gain x2 + offset +300,0.8792,0.7849,0.8635,0.8962
+gain x0.5,0.8792,0.7849,0.8635,0.8962
+extra noise +50% sigma,0.8783,0.7835,0.8659,0.8918
+extra noise +100% sigma,0.8728,0.7752,0.8711,0.8762
+extra blur sigma=1px,0.8769,0.7813,0.8555,0.9001
+linear bg gradient,0.8792,0.7849,0.8636,0.8961
+flip+transpose,0.8786,0.784,0.8618,0.8969

@@ -1,0 +1,26 @@
+{
+ "name": "final_v4_oriented_adaptive",
+ "method": "oriented",
+ "zmap": {
+  "sig_w": 2.0,
+  "sig_l": [
+   3.0
+  ],
+  "n_orient": 16,
+  "sigma_bg": 20.0
+ },
+ "post": "adaptive",
+ "bin": {
+  "q": 75,
+  "qg": 75,
+  "tmin_g": 5,
+  "min_len": 10,
+  "radius": 2,
+  "sig_g": 1.5,
+  "tmin": 8,
+  "alpha": 0.4,
+  "beta": 0.4
+ },
+ "train_dice_per_frame": 0.8792949908139444,
+ "tuned_on": "train records only, frames 2,7,12,17,22,27"
+}
