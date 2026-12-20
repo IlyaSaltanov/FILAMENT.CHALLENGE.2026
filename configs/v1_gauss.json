@@ -1,0 +1,17 @@
+{
+ "name": "v1_gauss",
+ "method": "gauss",
+ "zmap": {
+  "sig": 1.5,
+  "sigma_bg": 20.0,
+  "noise": "white"
+ },
+ "post": "centreline",
+ "bin": {
+  "t_high": 20,
+  "t_low": 20,
+  "radius": 2
+ },
+ "train_dice_per_frame": 0.7628282629240006,
+ "tuned_on": "train records only (frames [2, 7, 12, 17, 22, 27])"
+}
